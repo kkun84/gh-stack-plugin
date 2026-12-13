@@ -1,0 +1,7 @@
+{
+  "name": "gh-stack",
+  "version": "0.1.0",
+  "description": "gh-stackでスタックPRを扱う。公式スキル、対話コマンドの安全ガード、split/status/syncコマンドを含む。",
+  "author": { "name": "kkun84" },
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "gh-stack",
+  "version": "0.1.0",
+  "description": "gh-stackでスタックPRを扱う。GitHub公式のスキルを同梱する。",
+  "author": { "name": "kkun84" },
+  "repository": "https://github.com/kkun84/gh-stack-plugin",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "gh-stack",
+    "shortDescription": "gh-stackでスタックPRを扱う",
+    "developerName": "kkun84",
+    "category": "Developer Tools"
+  }
+}

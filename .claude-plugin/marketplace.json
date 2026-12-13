@@ -1,0 +1,15 @@
+{
+  "name": "gh-stack-marketplace",
+  "owner": { "name": "kkun84" },
+  "metadata": { "description": "gh-stackでスタックPRを扱うプラグイン" },
+  "plugins": [
+    {
+      "name": "gh-stack",
+      "source": "./",
+      "description": "gh-stackでスタックPRを扱う。GitHub公式のスキルを同梱する。",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["gh-stack", "stacked-prs", "github"]
+    }
+  ]
+}
