@@ -1,3 +1,4 @@
+> [!NOTE]
 > このリポジトリは [github/gh-stack](https://github.com/github/gh-stack) にAIコーディングエージェント向けのプラグイン設定・コマンド・ガードフックを追加したフォークです。
 
 # GitHub Stacked PRs
